@@ -1,14 +1,7 @@
 cff-version: 1.2.0
-title: IBD-EMSA v1 public repository package
-message: Please cite the associated manuscript and archived release DOI once available.
+message: "Cite this candidate by Git commit. The manuscript byline is pending verification. Cite the October deposit separately when used (doi:10.5281/zenodo.23099378)."
+title: "Longitudinal multi-omics integration for modelling molecular-state trajectories and their clinical associations in inflammatory bowel disease"
 authors:
-  - family-names: Ma
-    given-names: Siyu
-  - family-names: Wang
-    given-names: Yuan
-  - family-names: Lian
-    given-names: Haifeng
-  - family-names: Li
-    given-names: Li-li
-version: v1-jcc-major-revision
-date-released: 2026-06-23
+  - name: "IBD-EMSA reproducibility project"
+version: "v2.0.0-dds-rc1"
+repository-code: "https://github.com/marcel10101/IBD-EMSA-v1-reproducibility"

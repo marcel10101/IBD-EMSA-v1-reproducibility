@@ -1,0 +1,3 @@
+Comparison,Delta AUROC,95% CI lower,95% CI upper,Display
+History-based model vs Current-state persistence,0.03768996960486326,0.010245889984892962,0.06833786368670093,+0.038 (0.010–0.068)
+History-based model vs Equal-step continuation,0.1400202634245188,0.0853286870546949,0.2005811231143001,+0.140 (0.085–0.201)

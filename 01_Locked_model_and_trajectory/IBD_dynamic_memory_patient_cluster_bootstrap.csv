@@ -1,0 +1,3 @@
+analysis,meaning,n_participants,patient_equal_MAE_improvement_A_minus_B,CI95_low,CI95_high,bootstrap_probability_improvement_positive,fraction_participants_with_lower_error_under_B
+Short-term: add prior delta12 to current-state model,positive = prior history improves prediction,48,0.010763916407867946,-0.011176296335135148,0.03296891456032401,0.832,0.5625
+Long-term: add older delta to current+recent-history model,positive = older history improves prediction,40,-0.0019773451136162563,-0.03862689768043487,0.0313180253064455,0.4726,0.55
