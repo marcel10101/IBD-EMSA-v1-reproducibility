@@ -1,0 +1,10 @@
+analysis,term,coef,CI95_low,CI95_high,p_value,n_windows,n_participants,interpretation
+Short-term pooled cluster-robust OLS,delta12,-0.348045,-0.479769,-0.216321,2.234625e-07,115,48,Pooled association; not a within-person estimate.
+Short-term participant fixed effects,delta12,0.348809,-0.17141,0.86903,0.188793,115,48,No significant within-person short-lag effect after current HI and intervals are controlled.
+"Short-term fixed effects, repeated-window participants only",delta12,0.348809,-0.1539,0.8515,0.173848,107,40,Same direction; CI crosses zero.
+Long-term pooled cluster-robust OLS,delta_older,-0.465565,-0.90136,-0.02977,0.036274,67,40,"Pooled association adjusted for current HI, recent change and all three time intervals."
+Long-term participant fixed effects,delta_older,-0.870731,-1.38267,-0.3588,0.000857,67,40,Within-person older-lag association; negative coefficient indicates delayed reversal/anti-persistence.
+"Long-term fixed effects, repeated-window participants only",delta_older,-0.870731,-1.3202,-0.4213,0.000146,51,24,Effect persists in the 24 participants contributing multiple four-visit windows.
+"Long-term fixed effects, older velocity sensitivity",velocity_older,-5.9722,-9.5101,-2.4343,0.000937,67,40,Same negative direction after scaling older change by its time interval.
+"Short-term subtype interaction, fixed effects",delta12 × UC,0.095429,-0.289892,0.48075,0.627388,115,48,No evidence of different short-lag effects in CD versus UC; limited power.
+"Long-term subtype interaction, fixed effects",delta_older × UC,0.138431,-0.374999,0.651862,0.59719,67,40,No evidence of different older-lag effects in CD versus UC; limited power.

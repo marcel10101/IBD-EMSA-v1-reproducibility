@@ -1,0 +1,26 @@
+cohort,fold,selected
+MBX_all,0,histidine; arachidonate; phenylacetate
+MBX_all,1,Trp - Cholate; histidine; arachidonate
+MBX_all,2,Trp - Cholate; histidine; arachidonate
+MBX_all,3,histidine; Trp - Cholate; arachidonate
+MBX_all,4,Trp - Cholate; indole-3-propionate; arachidonate
+MGX_current_available,0,Glu - deoxycholate; Trp - Cholate; Citrulline - Cholate
+MGX_current_available,1,Phe - deoxycholate; Citrulline - deoxycholate; indole-3-propionate
+MGX_current_available,2,Trp - Cholate; Trp - chenodeoxycholate; phenylacetate
+MGX_current_available,3,Trp - Cholate; histidine; indole-3-propionate
+MGX_current_available,4,histidine; 3-oxo lithocholic acid; indole-3-propionate
+MBX_IBD,0,histidine; Trp - Cholate; Asn - chenodeoxycholate
+MBX_IBD,1,histidine; kynurenic acid; C16:0 Ceramide (d18:1)
+MBX_IBD,2,histidine; C16:0 Ceramide (d18:1); arachidonate
+MBX_IBD,3,histidine; indole-3-propionate; arachidonate
+MBX_IBD,4,histidine; Ile - Cholate / Leu - Cholate; indole-3-propionate
+MBX_intermediate,0,Asn - deoxycholate; phenylacetate; indole-3-propionate
+MBX_intermediate,1,Asn - deoxycholate; Gln - ursodeoxycholate / Gln - hyodeoxycholate; Glu - deoxycholate
+MBX_intermediate,2,Trp - Cholate; Citrulline - deoxycholate; Asn - deoxycholate
+MBX_intermediate,3,indole-3-propionate; Trp - Cholate; Asp - chenodeoxycholate
+MBX_intermediate,4,histidine; Gln - ursodeoxycholate / Gln - hyodeoxycholate; succinate
+MBX_history,0,C16:0 Ceramide (d18:1); Gln - ursodeoxycholate / Gln - hyodeoxycholate; Tyr - ursodeoxycholate / Tyr - hyodeoxycholate
+MBX_history,1,arachidonate; taurodeoxycholate; Tyr - ursodeoxycholate / Tyr - hyodeoxycholate
+MBX_history,2,Trp - Cholate; arachidonate; C16:0 Ceramide (d18:1)
+MBX_history,3,glycochenodeoxycholate; Glu - deoxycholate; histidine
+MBX_history,4,Trp - Cholate; arachidonate; Tyr - ursodeoxycholate / Tyr - hyodeoxycholate

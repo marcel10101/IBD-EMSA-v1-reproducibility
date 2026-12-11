@@ -3,3 +3,11 @@ __pycache__/
 .env
 verified_output/
 private_inputs/
+/02_Transition_metabolomics/inputs/
+/02_Transition_metabolomics/raw_data/
+/02_Transition_metabolomics/results/
+/02_Transition_metabolomics/recomputed/
+/01_Locked_model_and_trajectory/01_source_data/
+/01_Locked_model_and_trajectory/02_results/
+/01_Locked_model_and_trajectory/03_figures/
+/data/
