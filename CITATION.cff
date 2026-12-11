@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the candidate by its Git commit and cite the October archive when using its materials."
+message: "Cite this candidate by Git commit. The manuscript byline is pending verification. Cite the October deposit separately when used (doi:10.5281/zenodo.23099378)."
 title: "Longitudinal multi-omics integration for modelling molecular-state trajectories and their clinical associations in inflammatory bowel disease"
 authors:
   - name: "IBD-EMSA reproducibility project"
